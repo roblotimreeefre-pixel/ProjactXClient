@@ -1,0 +1,13 @@
+[server_core.place_file]
+rbxl_uri = './Baseplate_v347.rbxl'
+
+[game_setup]
+roblox_version = "v347"
+
+[server_core]
+retrieve_default_user_code_call_mode = "lua"
+retrieve_default_user_code = '''
+function() -- float -> str
+    return string.format('Player%d', tick())
+end
+'''

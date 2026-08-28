@@ -1,0 +1,22 @@
+# Settings for jegg-launcher.exe.  Edited in place after install - no rebuild.
+# Delete this file and the launcher falls back to the values shown here.
+
+# Hosts a jegg:// link may point at, and the only hosts an update may come from.
+hosts = ["jegg.lol"]
+
+# Accepted range for the port in a jegg:// link.
+min_port = 2005
+max_port = 5000
+
+# How long to wait for the game window before offering Retry.
+connect_timeout_seconds = 60
+
+# Launch handshake.  The launcher reports its own version here before every
+# start of the game and only runs RFD.exe if the server hands out a ticket.
+# The host must also appear in "hosts" above, and the URL must be https.
+launch_url = "https://jegg.lol/api/client/launch"
+
+# Version feed, checked once per launch (2.5 s budget, https only).
+# Serve: {"version": "1.3.0", "url": "https://jegg.lol/JEGG-Setup.exe", "notes": "..."}
+# Leave empty to switch update checks off.
+update_url = "https://jegg.lol/version.json"

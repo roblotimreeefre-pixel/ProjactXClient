@@ -1,0 +1,11 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="GoogleAnalyticsConfiguration" referent="RBX9FE5135AED7448D993178B4D3C8DFF01">
+		<Properties>
+			<string name="Name">GoogleAnalyticsConfiguration</string>
+			<BinaryString name="Tags"></BinaryString>
+			<string name="gaID">F2F5F4F8-A5DB-46AD-81A0-FE28BE1B2BEA</string>
+		</Properties>
+	</Item>
+</roblox>

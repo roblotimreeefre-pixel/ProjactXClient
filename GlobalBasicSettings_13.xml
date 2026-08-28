@@ -1,0 +1,56 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<External>null</External>
+	<External>nil</External>
+	<Item class="UserGameSettings" referent="RBXCC1F409DAFD74BB8937AE38CC86DB008">
+		<Properties>
+			<bool name="AllTutorialsDisabled">false</bool>
+			<token name="CameraMode">0</token>
+			<bool name="CameraYInverted">false</bool>
+			<bool name="ChatVisible">true</bool>
+			<string name="CompletedTutorials"></string>
+			<bool name="ComputerCameraMovementChanged">false</bool>
+			<token name="ComputerCameraMovementMode">0</token>
+			<bool name="ComputerMovementChanged">false</bool>
+			<token name="ComputerMovementMode">0</token>
+			<token name="ControlMode">0</token>
+			<bool name="Fullscreen">false</bool>
+			<float name="GamepadCameraSensitivity">0.360000014</float>
+			<bool name="HasEverUsedVR">false</bool>
+			<float name="MasterVolume">1</float>
+			<bool name="MicroProfilerWebServerEnabled">false</bool>
+			<float name="MouseSensitivity">0.360000014</float>
+			<Vector2 name="MouseSensitivityFirstPerson">
+				<X>0.360000014</X>
+				<Y>0.360000014</Y>
+			</Vector2>
+			<Vector2 name="MouseSensitivityThirdPerson">
+				<X>0.360000014</X>
+				<Y>0.360000014</Y>
+			</Vector2>
+			<string name="Name">GameSettings</string>
+			<bool name="OnScreenProfilerEnabled">false</bool>
+			<bool name="PerformanceStatsVisible">false</bool>
+			<token name="SavedQualityLevel">0</token>
+			<bool name="StartMaximized">true</bool>
+			<Vector2 name="StartScreenPosition">
+				<X>-8</X>
+				<Y>-8</Y>
+			</Vector2>
+			<Vector2 name="StartScreenSize">
+				<X>1936</X>
+				<Y>1048</Y>
+			</Vector2>
+			<BinaryString name="Tags"></BinaryString>
+			<bool name="TouchCameraMovementChanged">false</bool>
+			<token name="TouchCameraMovementMode">0</token>
+			<bool name="TouchMovementChanged">false</bool>
+			<token name="TouchMovementMode">0</token>
+			<bool name="UsedCoreGuiIsVisibleToggle">false</bool>
+			<bool name="UsedCustomGuiIsVisibleToggle">false</bool>
+			<bool name="UsedHideHudShortcut">false</bool>
+			<bool name="VREnabled">true</bool>
+			<int name="VRRotationIntensity">1</int>
+			<string name="gaID"></string>
+		</Properties>
+	</Item>
+</roblox>
